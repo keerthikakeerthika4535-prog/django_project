@@ -1,0 +1,29 @@
+.product-image-box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+}
+
+.product-title {
+    font-weight: bold;
+}
+
+.product-description {
+    margin-top: 15px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}

@@ -1,0 +1,200 @@
+{% load static %}
+
+<html>
+<head>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>About Us - Fabindia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+            <nav class="navbar navbar-expand-lg navbar-light bg-warning">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Fabindia</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'home' %}">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'contact' %}">contact</a>
+          
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'login' %}">login</a>
+          
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'signup' %}">signup</a>
+          
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Shaadi Wardrobe
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+             <a class="nav-link active" aria-current="page" href="#">Lehengas</a>
+             <a class="nav-link active" aria-current="page" href="#">Bestsellers</a>
+            <li><hr class="dropdown-item"></li>
+            <a class="nav-link active" aria-current="page" href="{% url 'product' %}"> All Sarees</a>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<!-- About Hero Section -->
+<section class="bg-light text-center py-5">
+  <div class="container">
+    <h1 class="fw-bold">About Fabindia</h1>
+    <p class="lead">Celebrating Indian tradition with timeless fashion.</p>
+  </div>
+</section>
+
+<!-- About Content Section -->
+<section class="container my-5">
+  <div class="row align-items-center">
+    
+    <div class="col-md-6 mb-4">
+      <img src="{% static 'images\roses.jpg' %}" class="img-fluid rounded shadow" alt="About Us">
+    </div>
+
+    <div class="col-md-6">
+      <h2 class="fw-bold mb-3">Our Story</h2>
+      <p>
+        Fabindia was founded with a passion to bring traditional Indian 
+        fashion closer to modern women. Our collection features premium quality 
+        fabrics, intricate embroidery, and timeless designs.
+      </p>
+      <p>
+        From bridal lehengas to elegant silk sarees, we carefully curate 
+        every piece to ensure it reflects grace, culture, and sophistication.
+      </p>
+      <p>
+        Our mission is to empower women by helping them celebrate their heritage 
+        with confidence and style.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Mission & Vision Section -->
+<section class="bg-light py-5">
+  <div class="container">
+    <div class="row text-center">
+
+      <div class="col-md-6 mb-4">
+        <div class="p-4 shadow rounded bg-white">
+          <h3 class="fw-bold text-danger">Our Mission</h3>
+          <p>
+            To provide high-quality ethnic wear that blends traditional craftsmanship 
+            with contemporary fashion trends.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-4">
+        <div class="p-4 shadow rounded bg-white">
+          <h3 class="fw-bold text-danger">Our Vision</h3>
+          <p>
+            To become a trusted brand for ethnic fashion by delivering elegance, 
+            quality, and customer satisfaction.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="container my-5">
+  <h2 class="text-center fw-bold mb-4">Why Choose Us?</h2>
+  
+  <div class="row text-center">
+    <div class="col-md-4 mb-4">
+      <div class="p-4 shadow rounded">
+        <h5 class="fw-bold">Premium Quality</h5>
+        <p>We use high-quality fabrics and detailed craftsmanship.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-4 shadow rounded">
+        <h5 class="fw-bold">Affordable Prices</h5>
+        <p>Elegant ethnic wear at competitive prices.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-4 shadow rounded">
+        <h5 class="fw-bold">Customer Satisfaction</h5>
+        <p>Your happiness and trust are our top priorities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Enhanced Footer -->
+<footer class="bg-warning text-dark pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-danger">Fabindia</h5>
+        <p>
+          Celebrating Indian tradition with timeless fashion. 
+          We bring premium ethnic wear crafted with elegance, 
+          culture, and modern style.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-dark text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">About</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Ethnic Dresses</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Sarees</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold">Contact Us</h6>
+        <p class="mb-1"> 123 Fashion Street, Chennai, India</p>
+        <p class="mb-1"> +91 98765 43210</p>
+        <p class="mb-1">support@fabindia.com</p>
+      </div>
+        <!-- Social Icons -->
+        <div class="mt-3">
+          <a href="#" class="text-dark me-3 text-decoration-none"></a>
+          <a href="#" class="text-dark me-3 text-decoration-none"></a>
+          <a href="#" class="text-dark me-3 text-decoration-none"></a>
+          <a href="#" class="text-dark text-decoration-none"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="bg-dark">
+
+    <!-- Bottom Bar -->
+    <div class="text-center">
+      <p class="mb-0">&copy; 2026 Fabindia | Designed with love for Indian Tradition</p>
+    </div>
+</footer>
+</body>
+</html>
